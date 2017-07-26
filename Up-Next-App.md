@@ -8,7 +8,7 @@
 | :---         |     :---:      |          ---: |
 | ![](https://scontent-ort2-2.xx.fbcdn.net/v/t1.0-9/20265019_10104633683792598_7437045467859822453_n.jpg?oh=5199bfba83e09337a80e0bf5b655f72d&oe=59FFA4C7)   | ![](https://scontent-ort2-2.xx.fbcdn.net/v/t1.0-9/20245968_10104633683832518_6255780587701153719_n.jpg?oh=9af952f94ec9b928a7a1eb09b20f6ecc&oe=59EDE482)     | ![](https://scontent-ort2-2.xx.fbcdn.net/v/t1.0-9/20246414_10104633683797588_3855436370836612545_n.jpg?oh=b0d8e3133d6657e94447e32012bd43d3&oe=5A02A874)    |
 | About Up-Next     | Open-source Project       | Tech Docs      |
-| [Demo](https://www.youtube.com/watch?v=3b4NQZVzvX4)  | [About our community and how to contribute](https://github.com/CalleyChatham/up-next) | A step-by-step guide|
+| [Demo](https://www.youtube.com/watch?v=3b4NQZVzvX4)  | [About our community and how to contribute](https://github.com/CalleyChatham/up-next) | Step-by-step guide|
 ### Meet the team
 ![](https://scontent-ort2-2.xx.fbcdn.net/v/t1.0-9/20264909_10104633637370628_7540701755606531699_n.jpg?oh=657f10de04bedaff29e8622d7dc71e48&oe=59F63CFF)
 ![](https://scontent-ort2-2.xx.fbcdn.net/v/t1.0-9/20264762_10104633637021328_8134648565245145221_n.jpg?oh=d6bc079dedbc922fadac92691ff95a1f&oe=5A04297A)
